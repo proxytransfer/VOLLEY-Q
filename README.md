@@ -16,11 +16,12 @@ Predictive analytics is optional and deliberately deferred until the descriptive
 - A 71-second broadcast recording was supplied for initial media QA.
 - The supplied recording is not committed because it is a 146 MB broadcast asset. Keep it locally under `tests/fixtures/` or use private storage; do not publish copyrighted match footage.
 - The current audit script checks decoding, metadata and likely camera cuts. It is **not** a player/ball tracker.
+- Open-source candidates and their constraints are assessed in [the algorithm selection report](docs/ALGORITHM_SELECTION_REV_0_1.md).
 
 ## Run the initial video audit
 
 ```bash
-python -m pip install opencv-python numpy
+python -m pip install -r requirements.txt
 python scripts/audit_video.py /path/to/match.mp4 --out artifacts/video-audit
 ```
 
